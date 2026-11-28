@@ -1,0 +1,4 @@
+class Myclass{
+public:
+cout<<"Привет"<<endl;
+return 0;
